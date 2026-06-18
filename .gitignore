@@ -1,0 +1,9 @@
+node_modules/
+*.pptx
+*.pdf
+*.jpg
+*.png
+slide-*.jpg
+slide_new-*.jpg
+slide_qa-*.jpg
+int_qa-*.jpg

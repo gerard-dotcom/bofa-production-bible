@@ -1,0 +1,14 @@
+{
+  "name": "bofa-production-bible",
+  "version": "1.0.0",
+  "description": "BofA Business Banking Growth Tour — PPTX build scripts",
+  "scripts": {
+    "build:bible": "node build_bible_v2.js",
+    "build:internal": "node build_bofa_internal.js",
+    "build:sharon": "node build_sharon_v2.js",
+    "build:all": "node build_bible_v2.js && node build_bofa_internal.js && node build_sharon_v2.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
